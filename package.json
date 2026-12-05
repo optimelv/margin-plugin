@@ -1,0 +1,19 @@
+{
+  "name": "margin-open-plugin",
+  "version": "0.2.0",
+  "description": "Open CV review and writing guidance for ChatGPT, Codex and MCP clients.",
+  "private": true,
+  "license": "MIT",
+  "repository": "https://github.com/optimelv/margin-plugin",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/stdio.mjs",
+    "build": "node build.mjs",
+    "test": "node --test test/public.test.mjs && node build.mjs && node test-build.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "fflate": "0.8.3"
+  }
+}

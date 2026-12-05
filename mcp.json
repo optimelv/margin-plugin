@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "margin": {
+      "type": "streamable-http",
+      "url": "https://getmargin.si/api/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "client": { "mode": "provided", "clientId": "openai-margin", "tokenEndpointAuthMethod": "none" },
+            "authorizationUrl": "https://getmargin.si/api/plugin/authorize",
+            "tokenUrl": "https://getmargin.si/api/plugin/token",
+            "resource": "https://getmargin.si/api/mcp",
+            "baseScopes": ["workspace.read", "workspace.write"]
+          }
+        }
+      }
+    }
+  }
+}

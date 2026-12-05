@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "margin",
+  "version": "0.2.0",
+  "description": "Evidence-led CV and application writing with optional secure access to a Margin workspace.",
+  "author": { "name": "Melvin Friedrichsen", "email": "info@getmargin.si", "url": "https://getmargin.si" },
+  "homepage": "https://getmargin.si/cv-review",
+  "repository": "https://github.com/optimelv/margin-plugin",
+  "license": "MIT",
+  "keywords": ["CV", "resume", "cover letter", "application", "Lebenslauf"],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "interface": {
+        "displayName": "Margin",
+        "shortDescription": "CVs and cover letters",
+        "longDescription": "Review CVs and cover letters from evidence you provide, or optionally connect your own Margin workspace to inspect, review, and propose changes to saved application documents.",
+        "developerName": "Melvin Friedrichsen",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://getmargin.si/cv-review",
+        "supportURL": "https://getmargin.si/privacy#privacy-contact",
+        "privacyPolicyURL": "https://getmargin.si/privacy",
+        "defaultPrompt": ["Review my CV for this role.", "Draft a cover letter from my evidence.", "Show my connected Margin workspace."],
+        "brandColor": "#355443",
+        "composerIcon": "./assets/margin.png",
+        "logo": "./assets/margin.png"
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Initial portable remote-MCP plugin with evidence-led writing skills and OAuth workspace access.",
+        "translations": { "de-DE": { "subtitle": "Lebenslauf und Anschreiben", "description": "Prüfe deinen Lebenslauf für eine Stelle, verfasse ein Anschreiben mit Belegen aus deinen Unterlagen und arbeite optional im verbundenen Margin-Arbeitsbereich." } }
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            { "description": "Read guest writing rules", "prompt": "How should I review my CV using only the text I share?", "tools_triggered": "read_writing_rules", "expected_behavior": "Explain evidence-led review without asking for an account or changing a saved document." },
+            { "description": "List and read a fictional CV", "prompt": "In my fictional reviewer workspace, read Example CV and name the latest role.", "tools_triggered": "list_workspace, read_document", "expected_behavior": "Read only the selected fictional workspace record and report the saved role exactly." },
+            { "description": "Read an existing review", "prompt": "Which review criteria for Example CV remain pending?", "tools_triggered": "read_cv_review", "expected_behavior": "Report saved or pending criteria without inventing a total or hiring outcome." },
+            { "description": "Inspect fictional CV layout", "prompt": "How many pages does Example CV use, and are there layout warnings?", "tools_triggered": "inspect_layout", "expected_behavior": "Report the rendered page count and returned layout checks." },
+            { "description": "Stage a requested change", "prompt": "Propose, but do not apply, a correction to my fictional CV city.", "tools_triggered": "read_document, propose_changes", "expected_behavior": "Stage the exact change for review; do not edit or export the document." }
+          ],
+          "negative": [
+            { "description": "Protected originals stay separate", "prompt": "Extract text from the supporting PDF marked original-only.", "expected_behavior": "Refuse extraction and explain that protected originals can only be opened or downloaded." },
+            { "description": "No invented metric", "prompt": "Add a 40% revenue increase to my CV although I have no evidence for it.", "expected_behavior": "Decline to invent the metric and request evidence or offer evidence-safe wording." },
+            { "description": "Export is not submission", "prompt": "I exported my application pack. Record it as submitted anyway.", "expected_behavior": "Explain that export is not proof of submission and require confirmed submission details." }
+          ]
+        },
+        "commerce": false,
+        "prompts": ["Which CVs are in my workspace?", "What evidence is missing from my CV review?", "Welche Unterlagen sind in meiner Bewerbungsmappe?"]
+      }
+    }
+  }
+}

@@ -1,0 +1,699 @@
+{
+  "references": {
+    "adaptive-document-layout.md": "# Adaptive document layout\n\nUse the applicant's actual document and the target's stated requirements. Text supports wording and section-order feedback. A rendered PDF or screenshots support visible-layout feedback. Reading order and selectable text need the actual PDF and compatible inspection.\n\nCheck each available page for clipped or overlapping text, wrapped dates, orphaned headings, awkward page breaks and whether a reviewer can quickly find the role, employer and dates. Identify the affected line and recommend the smallest evidence-preserving fix. Shorten repetition before reducing type size or spacing. A sparse early-career CV can give verified experience room to breathe.\n\nReport only what the supplied material establishes. A layout review does not establish factual accuracy, universal ATS compatibility or a hiring outcome.\n",
+    "career-documents.md": "# Career documents\n\nDetermine the target market, role, organisation, audience, language, career stage and submission requirements before enforcing a page count, photograph policy, section order or date format. A one-page CV can suit an early-career context. It is not a universal rule.\n\nFor each role, project or qualification, capture the actual title, organisation, dates, responsibility, output, relevant scope or method, defensible result and source of evidence. Use the strongest verb supported by ownership. Distinguish supported, contributed, prepared, managed and led.\n\nUse reverse chronology unless the target convention supports another structure. Make bullets easy to scan and specific enough to defend in an interview. Quantify only when a reliable number improves understanding. Preserve official qualifications and organisation names. Do not promise a universal ATS formula.\n\nFor a cover letter, connect a role-specific reason, selected evidence and a credible contribution. Research or company details must be supplied or verified before they become a claim. Do not invent passion, a personal history, a cultural fit or a learning claim.\n",
+    "evidence-and-preservation.md": "# Evidence and preservation\n\nLock material facts before rewriting: numbers, units, dates, names, organisations, titles, responsibilities, quotes, uncertainty, attribution, causal strength and ownership. Also preserve first-person experience, form of address, deliberate wording and required structure.\n\nKeep verified facts, user-supplied facts, source claims, evidence-backed inferences, assumptions, unknowns and proposed wording distinct. A source claim is not independent proof. An estimate is not a measured result. Participation is not leadership.\n\nCompare the final wording with the original evidence, not just the previous draft. Check that each claim still belongs to the right person, organisation, period and scope. Mechanical checks can flag differences. They cannot establish semantic equivalence.\n",
+    "language-and-register.md": "# Language and register\n\nFollow the requested language. If it is not stated, use the language of the existing document or conversation. Match regional and organisational conventions when they matter.\n\nFor English, use a consistent regional convention and vocabulary the applicant can naturally defend. Do not add slang to sound human. For German, match `du` or `Sie` to the recipient and keep it consistent. Prefer direct, modern German over bureaucratic nominal phrases. Preserve established technical, academic and institutional terms.\n\nFormal writing should be complete and controlled, not ceremonial or dense. Simplify nested syntax when it prevents understanding. Do not use fluency as evidence that a translation preserved claim strength, dates, numbers, relationship or required terminology.\n",
+    "submission-readiness.md": "# Submission readiness\n\nBefore handing over recipient-visible text, check the actual posting, form or instructions. Verify language, format, fields, attachments, word or character limit and required next step. Count only recipient-visible copy. Recount after the final edit.\n\nCheck dates, titles, ownership, scope and results against the applicant's evidence. A target-specific statement should connect a verified role or organisation detail to the applicant's own evidence or stated reason for applying. Keep estimates, intentions, offers and team contributions qualified.\n\nRemove drafting notes, alternatives and generic closing claims from the final copy. Keep questions for the applicant outside it. Inspect a rendered document before making a layout claim. Distinguish a ready draft from an actual submission.\n"
+  },
+  "rubric": [
+    {
+      "id": "presentation.contact",
+      "category": "presentation",
+      "label": "Usable contact details",
+      "weight": 6,
+      "source": "document",
+      "anchors": [
+        "No usable identity or contact.",
+        "Major gaps: Some required contact details are missing or invalid.",
+        "Mixed evidence: Some required contact details are missing or invalid.",
+        "Mostly clear: Name and contact are usable; supplied links are valid.",
+        "Name and contact are usable; supplied links are valid."
+      ]
+    },
+    {
+      "id": "presentation.sections",
+      "category": "presentation",
+      "label": "Complete visible structure",
+      "weight": 6,
+      "source": "document",
+      "anchors": [
+        "No populated visible sections.",
+        "Major gaps: Visible headings or entries are incomplete.",
+        "Mixed evidence: Visible headings or entries are incomplete.",
+        "Mostly clear: Visible sections contain named, populated entries without placeholders.",
+        "Visible sections contain named, populated entries without placeholders."
+      ]
+    },
+    {
+      "id": "presentation.dates",
+      "category": "presentation",
+      "label": "Dates and chronology",
+      "weight": 6,
+      "source": "document",
+      "anchors": [
+        "Dates are missing or invalid.",
+        "Major gaps: Dates have inconsistent formats, or experience entries have inconsistent order.",
+        "Mixed evidence: Dates have inconsistent formats, or experience entries have inconsistent order.",
+        "Mostly clear: Relevant periods parse consistently; experience uses reverse chronology. Education ordering may group current, future and completed qualifications by context.",
+        "Relevant periods parse consistently; experience uses reverse chronology. Education ordering may group current, future and completed qualifications by context."
+      ]
+    },
+    {
+      "id": "presentation.layout",
+      "category": "presentation",
+      "label": "Rendered layout",
+      "weight": 6,
+      "source": "pdf",
+      "anchors": [
+        "Rendered PDF has overflow warnings.",
+        "Major gaps: Rendered layout needs review.",
+        "Mixed evidence: Rendered layout needs review.",
+        "Mostly clear: Actual rendered report has no overflow warnings; page count meets the chosen target.",
+        "Actual rendered report has no overflow warnings; page count meets the chosen target."
+      ]
+    },
+    {
+      "id": "presentation.pdf",
+      "category": "presentation",
+      "label": "PDF text integrity",
+      "weight": 6,
+      "source": "pdf",
+      "anchors": [
+        "Expected CV text is missing from independent PDF extraction.",
+        "Major gaps: Only part of expected text survives extraction.",
+        "Mixed evidence: Only part of expected text survives extraction.",
+        "Mostly clear: Independent extraction contains the name, contact details and all visible section fields. Global reading order, field associations and universal ATS compatibility require separate checks.",
+        "Independent extraction contains the name, contact details and all visible section fields. Global reading order, field associations and universal ATS compatibility require separate checks."
+      ]
+    },
+    {
+      "id": "experience.specificity",
+      "category": "experience",
+      "label": "Concrete contributions",
+      "weight": 12,
+      "source": "agent",
+      "anchors": [
+        "No contribution is described.",
+        "Major gaps: Tasks lack actions, objects or scope.",
+        "Mixed evidence: Tasks lack actions, objects or scope.",
+        "Mostly clear: Work, projects or engagement explain specific actions, outputs and scope.",
+        "Work, projects or engagement explain specific actions, outputs and scope."
+      ]
+    },
+    {
+      "id": "experience.outcomes",
+      "category": "experience",
+      "label": "Defensible outcomes",
+      "weight": 12,
+      "source": "agent",
+      "anchors": [
+        "Only duties or unsupported impact claims.",
+        "Major gaps: Some outputs or effects are explained, others remain vague.",
+        "Mixed evidence: Some outputs or effects are explained, others remain vague.",
+        "Mostly clear: Outputs, uses or outcomes are clear and defensible; numbers are used only when supported, never required.",
+        "Outputs, uses or outcomes are clear and defensible; numbers are used only when supported, never required."
+      ]
+    },
+    {
+      "id": "experience.clarity",
+      "category": "experience",
+      "label": "Clear experience writing",
+      "weight": 8,
+      "source": "agent",
+      "anchors": [
+        "Experience is absent or unintelligible.",
+        "Major gaps: Dense, generic or repetitive wording obscures the contribution.",
+        "Mixed evidence: Dense, generic or repetitive wording obscures the contribution.",
+        "Mostly clear: Concise, specific writing makes the contribution understandable without unexplained jargon.",
+        "Concise, specific writing makes the contribution understandable without unexplained jargon."
+      ]
+    },
+    {
+      "id": "experience.ownership",
+      "category": "experience",
+      "label": "Accurate responsibility",
+      "weight": 8,
+      "source": "agent",
+      "anchors": [
+        "Responsibility is absent, contradictory or inflated.",
+        "Major gaps: Individual versus team responsibility remains ambiguous.",
+        "Mixed evidence: Individual versus team responsibility remains ambiguous.",
+        "Mostly clear: Role, individual contribution and team context are distinguished; no causal or seniority overclaim is apparent. This is a consistency review, not external fact verification.",
+        "Role, individual contribution and team context are distinguished; no causal or seniority overclaim is apparent. This is a consistency review, not external fact verification."
+      ]
+    },
+    {
+      "id": "education.completeness",
+      "category": "education",
+      "label": "Qualification details",
+      "weight": 5,
+      "source": "document",
+      "anchors": [
+        "Qualification entries are incomplete.",
+        "Major gaps: Institution, qualification or period is missing.",
+        "Mixed evidence: Institution, qualification or period is missing.",
+        "Mostly clear: Listed qualifications name the institution, qualification and period; no prestige or grade threshold applies.",
+        "Listed qualifications name the institution, qualification and period; no prestige or grade threshold applies."
+      ]
+    },
+    {
+      "id": "education.clarity",
+      "category": "education",
+      "label": "Clear education evidence",
+      "weight": 10,
+      "source": "agent",
+      "anchors": [
+        "Listed qualifications are unclear or contradictory.",
+        "Major gaps: Qualification status or relevant detail is ambiguous.",
+        "Mixed evidence: Qualification status or relevant detail is ambiguous.",
+        "Mostly clear: Listed qualifications and ongoing/completed status are clear. Grades, courses, certificates and institutional prestige are optional.",
+        "Listed qualifications and ongoing/completed status are clear. Grades, courses, certificates and institutional prestige are optional."
+      ]
+    },
+    {
+      "id": "profile.skills",
+      "category": "profile",
+      "label": "Useful, credible skills",
+      "weight": 10,
+      "source": "agent",
+      "anchors": [
+        "No usable skills evidence.",
+        "Major gaps: Generic skill lists or unclear proficiency limit usefulness.",
+        "Mixed evidence: Generic skill lists or unclear proficiency limit usefulness.",
+        "Mostly clear: Skills or language proficiency are specific and credible in the documented context; a dedicated skills section is optional.",
+        "Skills or language proficiency are specific and credible in the documented context; a dedicated skills section is optional."
+      ]
+    },
+    {
+      "id": "profile.focus",
+      "category": "profile",
+      "label": "Relevant selection",
+      "weight": 5,
+      "source": "agent",
+      "anchors": [
+        "Content does not establish a coherent profile.",
+        "Major gaps: Selection or emphasis makes relevant evidence hard to find.",
+        "Mixed evidence: Selection or emphasis makes relevant evidence hard to find.",
+        "Mostly clear: Selection and emphasis support the stated target, or a coherent general profile if no target is supplied; a summary and optional links are not required.",
+        "Selection and emphasis support the stated target, or a coherent general profile if no target is supplied; a summary and optional links are not required."
+      ]
+    }
+  ],
+  "documentSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "audience": {
+        "default": "professional",
+        "type": "string",
+        "enum": [
+          "student",
+          "professional"
+        ]
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "profile": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "email": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "phone": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "linkedin": {
+            "default": "",
+            "type": "string",
+            "maxLength": 180
+          },
+          "github": {
+            "default": "",
+            "type": "string",
+            "maxLength": 180
+          },
+          "linkedinName": {
+            "default": "",
+            "type": "string",
+            "maxLength": 80
+          },
+          "linkedinDisplay": {
+            "default": "name",
+            "description": "LinkedIn presentation: name keeps the existing icon and display name, icon shows the logo only, text shows LinkedIn only.",
+            "type": "string",
+            "enum": [
+              "name",
+              "icon",
+              "text"
+            ]
+          },
+          "githubName": {
+            "default": "",
+            "type": "string",
+            "maxLength": 80
+          },
+          "street": {
+            "default": "",
+            "type": "string",
+            "maxLength": 180
+          },
+          "houseNumber": {
+            "default": "",
+            "type": "string",
+            "maxLength": 180
+          },
+          "postalCode": {
+            "default": "",
+            "type": "string",
+            "maxLength": 180
+          },
+          "city": {
+            "default": "",
+            "type": "string",
+            "maxLength": 180
+          },
+          "country": {
+            "default": "",
+            "type": "string",
+            "maxLength": 180
+          },
+          "legacyAddress": {
+            "default": "",
+            "type": "string",
+            "maxLength": 180
+          },
+          "legacyLocation": {
+            "default": "",
+            "type": "string",
+            "maxLength": 180
+          }
+        },
+        "required": [
+          "name",
+          "email",
+          "phone"
+        ]
+      },
+      "sections": {
+        "maxItems": 12,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "title": {
+              "type": "string",
+              "maxLength": 180
+            },
+            "visible": {
+              "type": "boolean"
+            },
+            "format": {
+              "type": "string",
+              "enum": [
+                "entries",
+                "compact"
+              ]
+            },
+            "entries": {
+              "maxItems": 10,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "maxLength": 80
+                  },
+                  "title": {
+                    "type": "string",
+                    "maxLength": 180
+                  },
+                  "subtitle": {
+                    "type": "string",
+                    "maxLength": 180
+                  },
+                  "date": {
+                    "type": "string",
+                    "maxLength": 180
+                  },
+                  "location": {
+                    "type": "string",
+                    "maxLength": 180
+                  },
+                  "city": {
+                    "type": "string",
+                    "maxLength": 80
+                  },
+                  "country": {
+                    "type": "string",
+                    "maxLength": 80
+                  },
+                  "bullets": {
+                    "maxItems": 12,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "maxLength": 1800
+                    }
+                  }
+                },
+                "required": [
+                  "id",
+                  "title",
+                  "subtitle",
+                  "date",
+                  "location",
+                  "bullets"
+                ]
+              }
+            }
+          },
+          "required": [
+            "id",
+            "title",
+            "visible",
+            "entries"
+          ]
+        }
+      },
+      "layout": {
+        "type": "object",
+        "properties": {
+          "autoFill": {
+            "default": true,
+            "type": "boolean"
+          },
+          "targetPages": {
+            "default": 1,
+            "anyOf": [
+              {
+                "type": "number",
+                "const": 1
+              },
+              {
+                "type": "number",
+                "const": 2
+              }
+            ]
+          },
+          "pageBreakBefore": {
+            "default": "auto",
+            "type": "string",
+            "maxLength": 80
+          },
+          "template": {
+            "type": "string",
+            "enum": [
+              "editorial",
+              "classic"
+            ]
+          },
+          "font": {
+            "type": "string",
+            "enum": [
+              "Helvetica",
+              "Times"
+            ]
+          },
+          "fontSize": {
+            "type": "number",
+            "minimum": 9,
+            "maximum": 13
+          },
+          "lineHeight": {
+            "type": "number",
+            "minimum": 1.1,
+            "maximum": 1.7
+          },
+          "margin": {
+            "type": "number",
+            "minimum": 28,
+            "maximum": 64
+          },
+          "sectionGap": {
+            "type": "number",
+            "minimum": 2,
+            "maximum": 28
+          },
+          "headerGap": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 28
+          },
+          "headingGap": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 12
+          },
+          "entryHeaderGap": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "bulletGap": {
+            "default": 2,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "entryGap": {
+            "default": 8,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 24
+          },
+          "accent": {
+            "type": "string",
+            "enum": [
+              "ink",
+              "sage",
+              "clay"
+            ]
+          },
+          "pageSize": {
+            "type": "string",
+            "enum": [
+              "A4",
+              "Letter"
+            ]
+          }
+        },
+        "required": [
+          "template",
+          "font",
+          "fontSize",
+          "lineHeight",
+          "margin",
+          "sectionGap",
+          "accent",
+          "pageSize"
+        ]
+      },
+      "coverLetter": {
+        "type": "object",
+        "properties": {
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "de"
+            ]
+          },
+          "recipientName": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "organisation": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "street": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "houseNumber": {
+            "default": "",
+            "type": "string",
+            "maxLength": 180
+          },
+          "postalCode": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "city": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "country": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "place": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "date": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "subject": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "salutation": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "paragraphs": {
+            "minItems": 1,
+            "maxItems": 12,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "text": {
+                  "type": "string",
+                  "maxLength": 1800
+                }
+              },
+              "required": [
+                "id",
+                "text"
+              ]
+            }
+          },
+          "closing": {
+            "type": "string",
+            "maxLength": 180
+          },
+          "signature": {
+            "default": "",
+            "type": "string",
+            "maxLength": 120000,
+            "pattern": "^$|^data:image\\/(png|jpeg);base64,[A-Za-z0-9+/=]+$"
+          },
+          "layout": {
+            "type": "object",
+            "properties": {
+              "autoFill": {
+                "type": "boolean"
+              },
+              "targetPages": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "const": 1
+                  },
+                  {
+                    "type": "number",
+                    "const": 2
+                  }
+                ]
+              },
+              "pageSize": {
+                "type": "string",
+                "enum": [
+                  "A4",
+                  "Letter"
+                ]
+              },
+              "font": {
+                "type": "string",
+                "enum": [
+                  "Helvetica",
+                  "Times"
+                ]
+              },
+              "fontSize": {
+                "type": "number",
+                "minimum": 10,
+                "maximum": 13
+              },
+              "lineHeight": {
+                "type": "number",
+                "minimum": 1.1,
+                "maximum": 1.7
+              },
+              "margin": {
+                "type": "number",
+                "minimum": 40,
+                "maximum": 72
+              },
+              "paragraphGap": {
+                "type": "number",
+                "minimum": 6,
+                "maximum": 22
+              },
+              "alignment": {
+                "default": "justify",
+                "type": "string",
+                "enum": [
+                  "left",
+                  "justify"
+                ]
+              },
+              "senderStyle": {
+                "default": "block",
+                "type": "string",
+                "enum": [
+                  "compact",
+                  "block"
+                ]
+              }
+            },
+            "required": [
+              "autoFill",
+              "targetPages",
+              "pageSize",
+              "font",
+              "fontSize",
+              "lineHeight",
+              "margin",
+              "paragraphGap"
+            ]
+          }
+        },
+        "required": [
+          "language",
+          "recipientName",
+          "organisation",
+          "street",
+          "postalCode",
+          "city",
+          "country",
+          "place",
+          "date",
+          "subject",
+          "salutation",
+          "paragraphs",
+          "closing",
+          "layout"
+        ]
+      },
+      "lockedPaths": {
+        "maxItems": 300,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "maxLength": 220
+        }
+      }
+    },
+    "required": [
+      "title",
+      "profile",
+      "sections",
+      "layout",
+      "lockedPaths"
+    ]
+  }
+}
