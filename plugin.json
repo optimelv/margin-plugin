@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "margin",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Evidence-led CV and application writing with optional secure access to a Margin workspace.",
   "author": { "name": "Melvin Friedrichsen", "email": "info@getmargin.si", "url": "https://getmargin.si" },
   "homepage": "https://getmargin.si/cv-review",
@@ -21,6 +21,7 @@
         "websiteURL": "https://getmargin.si/cv-review",
         "supportURL": "https://getmargin.si/privacy#privacy-contact",
         "privacyPolicyURL": "https://getmargin.si/privacy",
+        "termsOfServiceURL": "https://getmargin.si/terms",
         "defaultPrompt": ["Review my CV for this role.", "Draft a cover letter from my evidence.", "Show my connected Margin workspace."],
         "brandColor": "#355443",
         "composerIcon": "./assets/margin.png",
@@ -28,7 +29,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Codex-compatible MCP manifest alongside the mixed-auth OpenAI submission package.",
+        "release_notes": "Added English and German terms for the Margin plugin. The workspace connection and tools are unchanged.",
         "translations": { "de-DE": { "subtitle": "Lebenslauf und Anschreiben", "description": "Prüfe deinen Lebenslauf für eine Stelle, verfasse ein Anschreiben mit Belegen aus deinen Unterlagen und arbeite optional im verbundenen Margin-Arbeitsbereich." } }
       },
       "review": {

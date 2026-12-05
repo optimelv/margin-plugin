@@ -1,6 +1,6 @@
 {
   "name": "margin-open-plugin",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Open CV review and writing guidance for ChatGPT, Codex and MCP clients.",
   "private": true,
   "license": "MIT",
