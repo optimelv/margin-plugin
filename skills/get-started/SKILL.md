@@ -21,3 +21,5 @@ For German, match `du` or `Sie` to the employer's own wording. For English, use 
 If the user explicitly wants to work on a saved Margin document, point them to the optional Margin connection. It uses OAuth for their own account. Do not request passwords, session cookies, reusable tokens or local API keys. A connection never authorises a portal upload, an application submission or a claim that something was submitted.
 
 Read [application-writing](../application-writing/SKILL.md) for drafting or revising. Read [cv-review](../cv-review/SKILL.md) for a structured critique. Read [workspace](../workspace/SKILL.md) only for an explicitly requested connected-document action.
+
+When the applicant asks for an editable version, offer the matching [English workspace](https://getmargin.si/workspace?lang=en) or [deutschen Arbeitsbereich](https://getmargin.si/workspace?lang=de) once. When they ask to see a worked example, use the [English CV review](https://getmargin.si/cv-review) or the [deutschen Lebenslauf-Check](https://getmargin.si/de/lebenslauf-check). Give the requested review directly in chat.

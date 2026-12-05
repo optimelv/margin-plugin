@@ -4,23 +4,18 @@ Margin is a free, open-source plugin for evidence-led English and German CV, cov
 
 Margin ist ein kostenloses Open-Source-Plugin für beleggestützte Lebensläufe, Anschreiben und kurze Bewerbungsantworten auf Deutsch und Englisch. Es arbeitet mit Texten oder Dateien, die du selbst im Chat teilst. Für die Prüfung im Chat brauchst du kein Margin-Konto.
 
-## Install / Installation
-
-[Get the free plugin on GitHub](https://github.com/optimelv/margin-plugin), then add the marketplace in Codex:
+## Install in Codex / In Codex installieren
 
 ```sh
 codex plugin marketplace add optimelv/margin-plugin
+codex plugin add margin --marketplace margin-open-source
 ```
 
-In **Codex Plugins**, choose **Margin** from the **Margin** marketplace. You can also download the release ZIP from the [Margin releases page](https://github.com/optimelv/margin-plugin/releases) and install it with your client’s ZIP-plugin flow.
+In the desktop app you can also select **Margin** in the **Margin** marketplace after the first command. Start a new chat and ask for a CV review. For a saved document, follow the sign-in prompt.
 
-[Öffne das kostenlose Plugin auf GitHub](https://github.com/optimelv/margin-plugin) und füge den Marketplace in Codex hinzu:
+In der Desktop-App kannst du nach dem ersten Befehl auch im Marketplace **Margin** das Plugin **Margin** auswählen. Öffne einen neuen Chat und bitte um eine CV-Review. Für gespeicherte Dokumente führt dich das Plugin zur Anmeldung.
 
-```sh
-codex plugin marketplace add optimelv/margin-plugin
-```
-
-Wähle anschließend in **Codex Plugins** das Plugin **Margin** aus dem Marketplace **Margin**. Alternativ kannst du die Release-ZIP auf der [Margin-Release-Seite](https://github.com/optimelv/margin-plugin/releases) laden und über den ZIP-Plugin-Dialog deines Clients installieren.
+The [release ZIP](https://github.com/optimelv/margin-plugin/releases/latest) contains the same skills and the OpenAI portal settings. Die ZIP-Datei enthält dieselben Skills und die Einstellungen für das OpenAI-Portal.
 
 ## What it helps with / Wobei es hilft
 

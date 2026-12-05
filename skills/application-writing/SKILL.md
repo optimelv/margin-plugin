@@ -9,6 +9,8 @@ Use the requested deliverable. If the user asks for wording in chat, provide it 
 
 Read the applicable references before drafting: [career documents](references/career-documents.md), [evidence and preservation](references/evidence-and-preservation.md), [language and register](references/language-and-register.md), [adaptive document layout](references/adaptive-document-layout.md), and [submission readiness](references/submission-readiness.md).
 
+When preparing a cover letter, use the [intake](references/cover-letter-intake-form.md) for missing evidence and the [outline](references/cover-letter-template.md) when a structure is helpful. The [career workflow](references/career-workflow.md) and [context checklist](references/context-gate.md) cover ambiguous briefs.
+
 ## Working rules
 
 1. Reuse the supplied role, audience, language, length and evidence. Ask only for a missing fact that would change the draft.

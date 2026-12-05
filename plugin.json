@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "margin",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Evidence-led CV and application writing with optional secure access to a Margin workspace.",
   "author": { "name": "Melvin Friedrichsen", "email": "info@getmargin.si", "url": "https://getmargin.si" },
   "homepage": "https://getmargin.si/cv-review",
@@ -28,7 +28,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Initial portable remote-MCP plugin with evidence-led writing skills and OAuth workspace access.",
+        "release_notes": "Codex-compatible MCP manifest alongside the mixed-auth OpenAI submission package.",
         "translations": { "de-DE": { "subtitle": "Lebenslauf und Anschreiben", "description": "Prüfe deinen Lebenslauf für eine Stelle, verfasse ein Anschreiben mit Belegen aus deinen Unterlagen und arbeite optional im verbundenen Margin-Arbeitsbereich." } }
       },
       "review": {

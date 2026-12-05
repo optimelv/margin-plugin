@@ -1,7 +1,7 @@
 # Submission readiness
 
-Before handing over recipient-visible text, check the actual posting, form or instructions. Verify language, format, fields, attachments, word or character limit and required next step. Count only recipient-visible copy. Recount after the final edit.
+Check the draft against the actual posting, form or instructions. Verify the requested language, format, fields, attachments, word or character limit, and any required next step. Count only the text the recipient will see. Use the destination's count when available and recount after the last edit.
 
-Check dates, titles, ownership, scope and results against the applicant's evidence. A target-specific statement should connect a verified role or organisation detail to the applicant's own evidence or stated reason for applying. Keep estimates, intentions, offers and team contributions qualified.
+Check dates, titles, scope, ownership and results against the applicant's evidence. A statement about this employer should connect a verifiable feature of the role to the applicant's own experience or reason for applying. Keep an estimate, intention, offer or team contribution qualified accurately. Ask for missing support or omit the claim.
 
-Remove drafting notes, alternatives and generic closing claims from the final copy. Keep questions for the applicant outside it. Inspect a rendered document before making a layout claim. Distinguish a ready draft from an actual submission.
+Read the final wording as the recruiter will see it. Remove drafting notes, alternatives and generic closing claims. Keep any questions for the applicant outside the proposed text. Inspect the rendered document before claiming a layout result. Distinguish readiness from submission and use actual confirmation to report that an application was sent.

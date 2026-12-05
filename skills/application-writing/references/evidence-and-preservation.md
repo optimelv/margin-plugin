@@ -1,7 +1,45 @@
 # Evidence and preservation
 
-Lock material facts before rewriting: numbers, units, dates, names, organisations, titles, responsibilities, quotes, uncertainty, attribution, causal strength and ownership. Also preserve first-person experience, form of address, deliberate wording and required structure.
+## Locks
 
-Keep verified facts, user-supplied facts, source claims, evidence-backed inferences, assumptions, unknowns and proposed wording distinct. A source claim is not independent proof. An estimate is not a measured result. Participation is not leadership.
+Create a working ledger before any material rewrite.
 
-Compare the final wording with the original evidence, not just the previous draft. Check that each claim still belongs to the right person, organisation, period and scope. Mechanical checks can flag differences. They cannot establish semantic equivalence.
+Claim lock:
+
+- numbers, percentages, money, units, dates, periods, and denominators
+- names, organizations, products, job titles, qualifications, and responsibilities
+- URLs, citations, DOI, ISBN, legal provisions, case numbers, and source scope
+- quotations, code, filenames, field names, and technical terms
+- uncertainty, attribution, causal strength, and authority level
+
+Persona lock:
+
+- first-person experience and ownership
+- opinions, motivations, emotions, humor, and personal history
+- pronouns, form of address, and relationship
+- deliberate stylistic features supported by the user or samples
+
+Structure lock when required:
+
+- supplied template, rubric, section order, slide master, form fields, or machine-readable schema
+- explicit cuts and text marked for retention
+
+## Evidence states
+
+Label material as one of:
+
+- verified fact
+- user-supplied fact
+- source claim
+- evidence-backed inference
+- assumption
+- unknown
+- proposed wording or action
+
+Do not turn a source claim into independent proof. Do not turn an assumption into customer, employer, or legal fact. Do not replace an unverifiable source with an invented citation.
+
+## Revision comparison
+
+Compare the final text with the original ledger, not only with the previous editing pass. Check claim-to-entity binding, qualifiers, units, currency, source attribution, causality, ownership, and intentional omissions.
+
+Mechanical scripts can flag surface differences. They cannot certify semantic equivalence.

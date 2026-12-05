@@ -6,6 +6,11 @@ import { unzipSync } from 'fflate'
 
 const root = fileURLToPath(new URL('./', import.meta.url))
 const manifest = JSON.parse(await readFile(resolve(root, 'plugin.json'), 'utf8'))
+const codexMcp = JSON.parse(await readFile(resolve(root, 'mcp.json'), 'utf8'))
+const codexServer = codexMcp.mcpServers.margin
+assert.equal(codexServer.type, 'streamable-http')
+assert.equal(codexServer.url, 'https://getmargin.si/api/mcp')
+assert.equal(codexServer.extensions, undefined, 'root mcp.json must stay compatible with Codex CLI')
 const files = unzipSync(await readFile(resolve(root, `margin-${manifest.version}.zip`)))
 assert(files['plugin.json'] && files['mcp.json'] && files['assets/margin.png'] && files.LICENSE && files.NOTICE)
 assert(!Object.keys(files).some(name => name === 'build.mjs' || name === 'test-build.mjs' || name.endsWith('.zip')))
