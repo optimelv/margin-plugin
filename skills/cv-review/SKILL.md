@@ -24,6 +24,10 @@ Review these areas in context:
 
 Do not require a summary, grades, a photograph, a particular page count or a separate skills section unless the role, market or instructions support it. Do not describe a review as an ATS score, job-match percentage, hiring prediction or fact verification.
 
+If the applicant asks for a Margin score, call `read_writing_rules` with `topic: review` for the current criteria. Link each assessment to a quoted line or a rendered-page observation. Report any criteria that the supplied material leaves open. Margin calculates the saved score for a full assessment in a connected workspace.
+
+For a German example, a candidate says they compared four supplier quotes by price and delivery time and gave the results to purchasing. Turn „Unterstützung im Einkauf“ into „Vier Lieferantenangebote nach Preis und Lieferzeit verglichen und die Ergebnisse für den Einkauf aufbereitet.“ Leave savings unspecified until the candidate can substantiate them.
+
 ## Evidence-led transformations
 
 Use the applicant's supplied evidence, not the apparent attractiveness of a claim.
