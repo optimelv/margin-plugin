@@ -15,10 +15,21 @@ test('the offline edition reads the actual rubric and never requests a login', a
   await connect(null,undefined,async client => {
     const {tools} = await client.listTools()
     assert.deepEqual(tools.map(t=>t.name).sort(), ['get_document_schema','read_writing_rules'])
-    const review = await client.callTool({name:'read_writing_rules',arguments:{topic:'review'}})
-    const result = JSON.parse(review.content[0].text)
-    assert.ok(Object.keys(result.rubric).length)
-    assert.match(result.guidance['evidence-and-preservation.md'],/evidence/i)
+    for (const topic of [undefined, 'cv', 'letter', 'layout', 'evidence', 'language', 'review']) {
+      const review = await client.callTool({name:'read_writing_rules',arguments:topic ? {topic} : {}})
+      const serialized = review.content[0].text
+      assert.match(serialized,/^\{"policy":/)
+      const result = JSON.parse(serialized)
+      assert.match(result.policy,/never fabricate numbers, metrics, outcomes, ownership, dates/i)
+      assert.match(result.policy,/originalOnly.*only be opened or downloaded unchanged/i)
+      assert.match(result.policy,/never extract.*merge.*OCR.*hand it to another tool/i)
+      assert.match(result.policy,/Exporting prepares a file but does not submit/i)
+      assert.match(result.policy,/user confirms sending.*employer receipt is not required/i)
+      if (topic === 'review') {
+        assert.ok(Object.keys(result.rubric).length)
+        assert.match(result.guidance['evidence-and-preservation.md'],/evidence/i)
+      }
+    }
     assert.equal((await client.callTool({name:'list_workspace',arguments:{}})).isError,true)
     assert.equal((await client.callTool({name:'read_writing_rules',arguments:{topic:'wrong'}})).isError,true)
   })
