@@ -4,6 +4,8 @@ Margin is a free, open-source plugin for evidence-led English and German CV, cov
 
 Margin ist ein kostenloses Open-Source-Plugin für beleggestützte Lebensläufe, Anschreiben und kurze Bewerbungsantworten auf Deutsch und Englisch. Es arbeitet mit Texten oder Dateien, die du selbst im Chat teilst. Für die Prüfung im Chat brauchst du kein Margin-Konto.
 
+[See a CV review, line by line](https://getmargin.si/cv-review) &nbsp;&nbsp; [Beispiel für einen CV-Check](https://getmargin.si/de/lebenslauf-check)
+
 ## Install in Codex / In Codex installieren
 
 ```sh
