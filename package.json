@@ -3,7 +3,7 @@
   "version": "0.2.2",
   "description": "Open CV review and writing guidance for ChatGPT, Codex and MCP clients.",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": "https://github.com/optimelv/margin-plugin",
   "type": "module",
   "engines": { "node": ">=24" },
