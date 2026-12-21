@@ -6,7 +6,7 @@
   "author": { "name": "Melvin Friedrichsen", "email": "info@getmargin.si", "url": "https://getmargin.si" },
   "homepage": "https://getmargin.si/cv-review",
   "repository": "https://github.com/optimelv/margin-plugin",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": ["CV", "resume", "cover letter", "application", "Lebenslauf"],
   "extensions": {
     "com.openai": {
